@@ -1,12 +1,20 @@
-<!DOCTYPE html><!-- Ultimate Game Stash file--><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><html><head><title>Home | Compass</title>
+<!DOCTYPE html>
+
+
+<!-- Ultimate Game Stash file--> 
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+
+  <head>
+<title>Home | Compass</title>
     <script>
-alert("In the event you run into lag, try disabling v-sync by clicking the gear icon (bottom right), click Graphics Settings, Click VSync and change it from enabled to disabled.");
+alert("In the event you run into lag, try disabling v-sync by clicking the gear icon (bottom right), click Graphics Settings, Click VSync and change it from enabled to disabled. Dismiss this message to continue.");
       window.gameconfig = {
         name: "Trans rights",
-        url: "https://cdn.jsdelivr.net/gh/ap-math-class/exams@main/nds/goldenshield.iso",
+        url: "https://cdn.jsdelivr.net/gh/ap-math-class/exams@main/nds/Pokemon Golden Shield (v1.0).iso",
         core: "nds",
         min: 1,
-        max: 4,
+        max: 3,
       };
     </script>
     <script>
@@ -70,7 +78,8 @@ getParts("asd.js", 0, 100)
         display: inline-block;
       }
     </style>
-  <link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
+  <link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+</head>
   <body>
     <div id="game-container">
       <div id="game"></div>
@@ -103,11 +112,11 @@ getParts("asd.js", 0, 100)
           EJS_gameName = window.gameconfig.name;
           EJS_color = "#0064ff";
           EJS_startOnLoaded = true;
-          EJS_pathtodata = "https://cdn.jsdelivr.net/gh/genizy/emu@master/";
+          EJS_pathtodata = "https://cdn.jsdelivr.net/gh/bubblfan/emu@master/";
           EJS_gameUrl = gameUrl;
           const script = document.createElement("script");
           script.src =
-            "https://cdn.jsdelivr.net/gh/genizy/emu@master/loader.js";
+            "https://cdn.jsdelivr.net/gh/bubblfan/emu@master/loader.js";
           document.body.appendChild(script);
         })
         .catch((error) => {
@@ -116,6 +125,5 @@ getParts("asd.js", 0, 100)
             "Error loading game.";
         });
     </script>
-  
- <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>
+  </body>
+</html> 

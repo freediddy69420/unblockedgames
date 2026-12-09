@@ -1,4 +1,7 @@
-<!-- ultimate game stash file --><html><head><title>Home | Compass</title> 
+<!-- ultimate game stash file -->
+<html>
+  <head>
+<title>Home | Compass</title>
     <script>
       window.gameconfig = {
         name: "final fantasy",
@@ -34,12 +37,12 @@
       function getParts(file, start, end) {
         let parts = [];
         for (let i = start; i <= end; i++) {
-          let padded = String(i).padStart((end+"").length, '0');
+          let padded = String(i).padStart((end + "").length, "0");
           parts.push(file + ".part" + padded);
         }
         return parts;
       }
-getParts("asd.js", 0, 100)
+      getParts("asd.js", 0, 100);
     </script>
     <style>
       body,
@@ -69,7 +72,8 @@ getParts("asd.js", 0, 100)
         display: inline-block;
       }
     </style>
-  <link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
+  <link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+</head>
   <body>
     <div id="game-container">
       <div id="game"></div>
@@ -80,7 +84,7 @@ getParts("asd.js", 0, 100)
       var parts = getParts(
         window.gameconfig.url,
         window.gameconfig.min,
-        window.gameconfig.max
+        window.gameconfig.max,
       );
       var totalParts = parts.length;
 
@@ -102,11 +106,11 @@ getParts("asd.js", 0, 100)
           EJS_gameName = window.gameconfig.name;
           EJS_color = "#0064ff";
           EJS_startOnLoaded = true;
-          EJS_pathtodata = "https://cdn.jsdelivr.net/gh/genizy/emu@master/";
+          EJS_pathtodata = "https://cdn.jsdelivr.net/gh/bubblfan/emu@master/";
           EJS_gameUrl = gameUrl;
           const script = document.createElement("script");
           script.src =
-            "https://cdn.jsdelivr.net/gh/genizy/emu@master/loader.js";
+            "https://cdn.jsdelivr.net/gh/bubblfan/emu@master/loader.js";
           document.body.appendChild(script);
         })
         .catch((error) => {
@@ -115,6 +119,5 @@ getParts("asd.js", 0, 100)
             "Error loading game.";
         });
     </script>
-  
-  <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>
+  </body>
+</html>

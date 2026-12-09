@@ -1,7 +1,12 @@
-<!-- ultimate game stash FILE --><!-- shxyder --><!DOCTYPE html><html lang="en-us"><head><title>Home | Compass</title>
+<!-- ultimate game stash FILE -->
+<!-- shxyder -->
+<!doctype html>
+<html lang="en-us">
+
+<head>
   <meta charset="utf-8">
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  
+  <title>Home | Compass</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
 
@@ -28,10 +33,11 @@
     #ContextButton { font-size: 30px; cursor: pointer; opacity: 0.7; user-select: none; }
     #ContextMenu a { display: block; padding: 10px; background: #444; color: #eee; text-decoration: none; border: 1px solid #555; margin-top: 5px; border-radius: 5px; }
   </style>
-<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
+<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+</head>
 
 <body>
-  <canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
+  <canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex=-1></canvas>
   <div id="overlayDiv"></div>
 
   
@@ -49,7 +55,7 @@
   </div>
 
   <div id="ContextContainer">
-    <a id="ContextButton">≡</a>
+    <a id="ContextButton">&#8801;</a>
     <div id="ContextMenu" style="display: none;">
         <a href="javascript:onSavegamesExport();">Export Saves</a>
         <a href="https://www.renpy.org/" target="_blank">Powered by Ren'Py</a>
@@ -150,6 +156,5 @@
         menu.style.display = (menu.style.display === 'none') ? 'block' : 'none';
     });
   </script>
-
-<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>
+</body>
+</html>

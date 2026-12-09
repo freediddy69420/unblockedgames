@@ -1,22 +1,27 @@
-<!-- Ultimate Game Stash file--><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><!DOCTYPE html><html><head><title>Home | Compass</title>
+<!-- Ultimate Game Stash file-->
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+<!doctype html>
+<html>
+<head>
 <base href="https://rawcdn.githack.com/Stinkalistic/UGS/cead580593b0a81e9dc197057521ccbcb7e7ca61/MISC/jazz2/">
 	<meta charset="UTF-8">
-	
+	<title>Home | Compass</title>
 
-	<link rel="canonical" href="https://deat.tk/jazz2/wasm/">
-	
+	<link rel="canonical" href="https://deat.tk/jazz2/wasm/" />
+	<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, minimal-ui, viewport-fit=cover">
 	<meta name="apple-mobile-web-app-capable" content="yes">
 	<meta name="mobile-web-app-capable" content="yes">
 	<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 	<meta name="theme-color" content="#000000">
-	<link rel="manifest" href="manifest.json">
-	<link rel="prefetch" href="manifest.json">
+	<link rel="manifest" href="manifest.json" />
+	<link rel="prefetch" href="manifest.json" />
 
-	<meta property="og:type" content="website">
-	<meta property="og:title" content="Jazz² Resurrection">
-	<meta property="og:description" content="Play Jazz² Resurrection (open-source Jazz Jackrabbit 2 reimplementation) directly in the browser">
-	<meta property="og:image" content="http://deat.tk/jazz2/images/logo.gif">
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Jazz² Resurrection" />
+	<meta property="og:description" content="Play Jazz² Resurrection (open-source Jazz Jackrabbit 2 reimplementation) directly in the browser" />
+	<meta property="og:image" content="http://deat.tk/jazz2/images/logo.gif" />
 
 	<style>
 		body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;font-size:.74em;background:#000;color:#fff;}
@@ -38,7 +43,7 @@
 	</style>
 	
 	<!--<script async src="https://www.googletagmanager.com/gtag/js?id=G-DLG5Q7831Y"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DLG5Q7831Y');</script>-->
-<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
+</head>
 <body>
 	<div id="game-container">
 		<div id="loading-screen">
@@ -55,7 +60,7 @@
 		<div id="titlebar-transition"></div>
 	</div>
 
-	<script type="text/javascript">
+	<script type='text/javascript'>
 	// Replace XMLHttpRequest with fetch
 	class XMLHttpRequest{open(t,e){"GET"!=t&&console.error("Method not implemented:",t),this._url=e}get status(){return this._status}get statusText(){return this._statusText}set onprogress(t){this._onprogress=t}set onerror(t){this._onerror=t}set onload(t){this._onload=t}set responseType(t){"arraybuffer"!=t&&console.error("Response type not implemented",t)}send(){fetch(this._url).then(t=>(this._status=t.status,this._statusText=t.statusText,t.arrayBuffer())).then(t=>{this._arrayBuffer=t,this._onload&&this._onload({})}).catch(t=>{this._onerror&&(console.error("Could not fetch:",t),this._onerror({}))})}get responseText(){console.error("Not implemented: getting responseText")}get response(){return this._arrayBuffer}}
 
@@ -198,8 +203,7 @@
 		});
 	}
 	</script>
-	<script type="text/javascript" src="jazz2.js"></script>
-<script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;8b86941861ea4bcfbda772b40cbd41db&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
-
-<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>
+	<script type='text/javascript' src='jazz2.js'></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"8b86941861ea4bcfbda772b40cbd41db","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

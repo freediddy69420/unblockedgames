@@ -1,19 +1,27 @@
-<!-- Ultimate Game Stash file--><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><!DOCTYPE html><html lang="en"><head><title>Home | Compass</title>
+
+
+<!-- Ultimate Game Stash file--> 
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+<!doctypehtml>
+	<html lang=en>
+
+	<head>
         <base href="https://cdn.jsdelivr.net/gh/web-ports/ac-gamecube@main/">
-		<meta charset="utf-8">
-		<meta content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover" name="viewport">
-		<meta content="#000000" name="theme-color">
-		<meta content="dark" name="color-scheme">
-		<meta content="yes" name="apple-mobile-web-app-capable">
-		<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style">
-		<meta content="Slider" name="apple-mobile-web-app-title">
-		<meta content="yes" name="mobile-web-app-capable">
-		<link href="manifest.webmanifest" rel="manifest">
-		
-		
-		<link href="fonts/work-sans-400.woff2" rel="preload" type="font/woff2" as="font" crossorigin="">
-		<link href="fonts/fragment-mono-400.woff2" rel="preload" type="font/woff2" as="font" crossorigin="">
-		<link href="shell.css" rel="stylesheet">
+		<meta charset=utf-8>
+		<meta content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover" name=viewport>
+		<meta content=#000000 name=theme-color>
+		<meta content=dark name=color-scheme>
+		<meta content=yes name=apple-mobile-web-app-capable>
+		<meta content=black-translucent name=apple-mobile-web-app-status-bar-style>
+		<meta content=Slider name=apple-mobile-web-app-title>
+		<meta content=yes name=mobile-web-app-capable>
+		<link href=manifest.webmanifest rel=manifest>
+		<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+		<link href=icon-192.png rel=apple-touch-icon>
+		<link href=fonts/work-sans-400.woff2 rel=preload type=font/woff2 as=font crossorigin>
+		<link href=fonts/fragment-mono-400.woff2 rel=preload type=font/woff2 as=font crossorigin>
+		<link href=shell.css rel=stylesheet>
 		<style>
 			#rom-picker { display: none !important; }
 			body { background: #000; }
@@ -40,7 +48,7 @@
 				100% { background-position: 0% 50%; }
 			}
 		</style>
-		
+		<title>Home | Compass</title>
 		<script>
 			! function() {
 				var e = HTMLCanvasElement.prototype.getContext;
@@ -50,207 +58,207 @@
 				}
 			}()
 		</script>
-	<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
+	</head>
 
 	<body>
 		<div id="loading-text">LOADING...</div>
-		<div id="container"><canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas><canvas id="postfx-overlay" aria-hidden="true"></canvas></div>
-		<div id="status" style="display:none"></div>
-		<div id="progress"></div>
-		<div id="loading-overlay" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" height="56" width="56" xmlns="http://www.w3.org/2000/svg">
-				<circle cx="12" cy="12" r="0" fill="currentColor">
-					<animate attributeName="r" begin="0;SVGftllRbIv.begin+0.6s" dur="1.2s" fill="freeze" values="0;11" id="SVG0cdVlcnN" calcMode="spline" keySplines=".52,.6,.25,.99"></animate>
-					<animate attributeName="opacity" begin="0;SVGftllRbIv.begin+0.6s" dur="1.2s" fill="freeze" values="1;0" calcMode="spline" keySplines=".52,.6,.25,.99"></animate>
+		<div id=container><canvas id=canvas oncontextmenu=event.preventDefault() tabindex=-1></canvas><canvas id=postfx-overlay aria-hidden=true></canvas></div>
+		<div id=status style=display:none></div>
+		<div id=progress></div>
+		<div id=loading-overlay aria-hidden=true><svg viewBox="0 0 24 24" aria-hidden=true height=56 width=56 xmlns=http://www.w3.org/2000/svg>
+				<circle cx=12 cy=12 r=0 fill=currentColor>
+					<animate attributeName=r begin=0;SVGftllRbIv.begin+0.6s dur=1.2s fill=freeze values=0;11 id=SVG0cdVlcnN calcMode=spline keySplines=.52,.6,.25,.99 />
+					<animate attributeName=opacity begin=0;SVGftllRbIv.begin+0.6s dur=1.2s fill=freeze values=1;0 calcMode=spline keySplines=.52,.6,.25,.99 />
 				</circle>
-				<circle cx="12" cy="12" r="0" fill="currentColor">
-					<animate attributeName="r" begin="SVG0cdVlcnN.begin+0.6s" dur="1.2s" fill="freeze" values="0;11" id="SVGftllRbIv" calcMode="spline" keySplines=".52,.6,.25,.99"></animate>
-					<animate attributeName="opacity" begin="SVG0cdVlcnN.begin+0.6s" dur="1.2s" fill="freeze" values="1;0" calcMode="spline" keySplines=".52,.6,.25,.99"></animate>
+				<circle cx=12 cy=12 r=0 fill=currentColor>
+					<animate attributeName=r begin=SVG0cdVlcnN.begin+0.6s dur=1.2s fill=freeze values=0;11 id=SVGftllRbIv calcMode=spline keySplines=.52,.6,.25,.99 />
+					<animate attributeName=opacity begin=SVG0cdVlcnN.begin+0.6s dur=1.2s fill=freeze values=1;0 calcMode=spline keySplines=.52,.6,.25,.99 />
 				</circle>
 			</svg></div>
-		<div id="touch-controls" aria-hidden="true">
-			<div id="tc-stick-zone">
-				<div id="tc-stick-hint" aria-hidden="true"><svg viewBox="0 0 100 100">
-						<circle cx="50" cy="50" r="46" class="hint-bg"></circle>
-						<circle cx="50" cy="50" r="20" class="hint-knob"></circle>
+		<div id=touch-controls aria-hidden=true>
+			<div id=tc-stick-zone>
+				<div id=tc-stick-hint aria-hidden=true><svg viewBox="0 0 100 100">
+						<circle cx=50 cy=50 r=46 class=hint-bg />
+						<circle cx=50 cy=50 r=20 class=hint-knob />
 					</svg></div>
 			</div>
-			<div id="tc-cstick-zone">
-				<div id="tc-cstick-hint" aria-hidden="true"><svg viewBox="0 0 100 100">
-						<circle cx="50" cy="50" r="46" class="hint-bg"></circle>
-						<circle cx="50" cy="50" r="20" class="hint-knob"></circle><text class="tc-label" x="50" y="50">C</text>
+			<div id=tc-cstick-zone>
+				<div id=tc-cstick-hint aria-hidden=true><svg viewBox="0 0 100 100">
+						<circle cx=50 cy=50 r=46 class=hint-bg />
+						<circle cx=50 cy=50 r=20 class=hint-knob /><text class=tc-label x=50 y=50>C</text>
 					</svg></div>
 			</div>
-			<div class="tc-button" id="tc-dpad" aria-label="D-pad" data-tc-dpad="1"><svg viewBox="0 0 100 100">
-					<path d="M36 4 H64 V36 H96 V64 H64 V96 H36 V64 H4 V36 H36 Z" class="tc-bg"></path>
+			<div class=tc-button id=tc-dpad aria-label=D-pad data-tc-dpad=1><svg viewBox="0 0 100 100">
+					<path d="M36 4 H64 V36 H96 V64 H64 V96 H36 V64 H4 V36 H36 Z" class=tc-bg />
 				</svg></div>
-			<div id="tc-dpad-cluster">
-				<div class="tc-button" id="tc-dpad-up" aria-label="Up" data-tc-button="0x0008"><svg viewBox="0 0 100 100">
-						<circle cx="50" cy="50" r="46" class="tc-bg"></circle>
-						<polygon class="tc-arrow" points="50,43 60,57 40,57"></polygon>
+			<div id=tc-dpad-cluster>
+				<div class=tc-button id=tc-dpad-up aria-label=Up data-tc-button=0x0008><svg viewBox="0 0 100 100">
+						<circle cx=50 cy=50 r=46 class=tc-bg />
+						<polygon class=tc-arrow points="50,43 60,57 40,57" />
 					</svg></div>
-				<div class="tc-button" id="tc-dpad-down" aria-label="Down" data-tc-button="0x0004"><svg viewBox="0 0 100 100">
-						<circle cx="50" cy="50" r="46" class="tc-bg"></circle>
-						<polygon class="tc-arrow" points="50,57 40,43 60,43"></polygon>
+				<div class=tc-button id=tc-dpad-down aria-label=Down data-tc-button=0x0004><svg viewBox="0 0 100 100">
+						<circle cx=50 cy=50 r=46 class=tc-bg />
+						<polygon class=tc-arrow points="50,57 40,43 60,43" />
 					</svg></div>
-				<div class="tc-button" id="tc-dpad-left" aria-label="Left" data-tc-button="0x0001"><svg viewBox="0 0 100 100">
-						<circle cx="50" cy="50" r="46" class="tc-bg"></circle>
-						<polygon class="tc-arrow" points="43,50 57,40 57,60"></polygon>
+				<div class=tc-button id=tc-dpad-left aria-label=Left data-tc-button=0x0001><svg viewBox="0 0 100 100">
+						<circle cx=50 cy=50 r=46 class=tc-bg />
+						<polygon class=tc-arrow points="43,50 57,40 57,60" />
 					</svg></div>
-				<div class="tc-button" id="tc-dpad-right" aria-label="Right" data-tc-button="0x0002"><svg viewBox="0 0 100 100">
-						<circle cx="50" cy="50" r="46" class="tc-bg"></circle>
-						<polygon class="tc-arrow" points="57,50 43,40 43,60"></polygon>
-					</svg></div>
-			</div>
-			<div id="tc-face-cluster">
-				<div class="tc-button" id="tc-a" aria-label="A" data-tc-button="0x0100"><svg viewBox="0 0 100 100">
-						<circle cx="50" cy="50" r="46" class="tc-bg"></circle><text class="tc-label" x="50" y="52">A</text>
-					</svg></div>
-				<div class="tc-button" id="tc-b" aria-label="B" data-tc-button="0x0200"><svg viewBox="0 0 100 100">
-						<circle cx="50" cy="50" r="46" class="tc-bg"></circle><text class="tc-label" x="50" y="52">B</text>
-					</svg></div>
-				<div class="tc-button" id="tc-y" aria-label="Y" data-tc-button="0x0800"><svg viewBox="0 0 100 100">
-						<circle cx="50" cy="50" r="46" class="tc-bg"></circle><text class="tc-label" x="50" y="52">Y</text>
-					</svg></div>
-				<div class="tc-button" id="tc-x" aria-label="X" data-tc-button="0x0400"><svg viewBox="0 0 100 100">
-						<circle cx="50" cy="50" r="46" class="tc-bg"></circle><text class="tc-label" x="50" y="52">X</text>
+				<div class=tc-button id=tc-dpad-right aria-label=Right data-tc-button=0x0002><svg viewBox="0 0 100 100">
+						<circle cx=50 cy=50 r=46 class=tc-bg />
+						<polygon class=tc-arrow points="57,50 43,40 43,60" />
 					</svg></div>
 			</div>
-			<div id="tc-shoulder-row">
-				<div class="tc-button" id="tc-l" aria-label="L" data-tc-button="0x0040"><svg viewBox="0 0 100 50">
-						<rect height="46" width="96" x="2" y="2" class="tc-bg" rx="14"></rect><text class="tc-label" x="50" y="27">L</text>
+			<div id=tc-face-cluster>
+				<div class=tc-button id=tc-a aria-label=A data-tc-button=0x0100><svg viewBox="0 0 100 100">
+						<circle cx=50 cy=50 r=46 class=tc-bg /><text class=tc-label x=50 y=52>A</text>
 					</svg></div>
-				<div class="tc-button" id="tc-start" aria-label="Start" data-tc-button="0x1000"><svg viewBox="0 0 100 50">
-						<rect height="46" width="96" x="2" y="2" class="tc-bg" rx="14"></rect><text class="tc-label" x="50" y="27">START</text>
+				<div class=tc-button id=tc-b aria-label=B data-tc-button=0x0200><svg viewBox="0 0 100 100">
+						<circle cx=50 cy=50 r=46 class=tc-bg /><text class=tc-label x=50 y=52>B</text>
 					</svg></div>
-				<div class="tc-button" id="tc-z" aria-label="Z" data-tc-button="0x0010"><svg viewBox="0 0 100 50">
-						<rect height="46" width="96" x="2" y="2" class="tc-bg" rx="14"></rect><text class="tc-label" x="50" y="27">Z</text>
+				<div class=tc-button id=tc-y aria-label=Y data-tc-button=0x0800><svg viewBox="0 0 100 100">
+						<circle cx=50 cy=50 r=46 class=tc-bg /><text class=tc-label x=50 y=52>Y</text>
 					</svg></div>
-				<div class="tc-button" id="tc-r" aria-label="R" data-tc-button="0x0020"><svg viewBox="0 0 100 50">
-						<rect height="46" width="96" x="2" y="2" class="tc-bg" rx="14"></rect><text class="tc-label" x="50" y="27">R</text>
+				<div class=tc-button id=tc-x aria-label=X data-tc-button=0x0400><svg viewBox="0 0 100 100">
+						<circle cx=50 cy=50 r=46 class=tc-bg /><text class=tc-label x=50 y=52>X</text>
+					</svg></div>
+			</div>
+			<div id=tc-shoulder-row>
+				<div class=tc-button id=tc-l aria-label=L data-tc-button=0x0040><svg viewBox="0 0 100 50">
+						<rect height=46 width=96 x=2 y=2 class=tc-bg rx=14 /><text class=tc-label x=50 y=27>L</text>
+					</svg></div>
+				<div class=tc-button id=tc-start aria-label=Start data-tc-button=0x1000><svg viewBox="0 0 100 50">
+						<rect height=46 width=96 x=2 y=2 class=tc-bg rx=14 /><text class=tc-label x=50 y=27>START</text>
+					</svg></div>
+				<div class=tc-button id=tc-z aria-label=Z data-tc-button=0x0010><svg viewBox="0 0 100 50">
+						<rect height=46 width=96 x=2 y=2 class=tc-bg rx=14 /><text class=tc-label x=50 y=27>Z</text>
+					</svg></div>
+				<div class=tc-button id=tc-r aria-label=R data-tc-button=0x0020><svg viewBox="0 0 100 50">
+						<rect height=46 width=96 x=2 y=2 class=tc-bg rx=14 /><text class=tc-label x=50 y=27>R</text>
 					</svg></div>
 			</div>
 		</div>
-		<div id="rom-picker" aria-hidden="true">
+		<div id=rom-picker aria-hidden=true>
 			<h1>Slider – A Web Port of Animal Crossing (GameCube)</h1>
-			<div id="webkit-warning" style="display:none" role="alert"><strong>Warning:</strong> Safari and <b>all</b> iOS browsers have a known memory leak (<a href="https://bugs.webkit.org/show_bug.cgi?id=304810" rel="noopener" target="_blank">WebKit bug 304810</a>) that causes this application's memory usage to climb until the page crashes after about a minute. For a stable session try a Chrome, Edge, or any other Chromium-based browser on a desktop OS or Chrome on Android.</div>
-			<ol id="rom-instructions">
+			<div id=webkit-warning style=display:none role=alert><strong>Warning:</strong> Safari and <b>all</b> iOS browsers have a known memory leak (<a href="https://bugs.webkit.org/show_bug.cgi?id=304810" rel=noopener target=_blank>WebKit bug 304810</a>) that causes this application's memory usage to climb until the page crashes after about a minute. For a stable session try a Chrome, Edge, or any other Chromium-based browser on a desktop OS or Chrome on Android.</div>
+			<ol id=rom-instructions>
 				<li>Although this is a port and not an emulator, no assets are distributed here. A disc image file of AC is still necessary to play the game for this reason.</li>
-				<li>Thank you to <a href="https://github.com/ACreTeam/ac-decomp">ACreTeam</a> and <a href="https://github.com/flyngmt/ACGC-PC-Port">flyngmt</a> for their work on the decomp and PC port of ACGC, on which this project is built on top of.</li>
+				<li>Thank you to <a href=https://github.com/ACreTeam/ac-decomp>ACreTeam</a> and <a href=https://github.com/flyngmt/ACGC-PC-Port>flyngmt</a> for their work on the decomp and PC port of ACGC, on which this project is built on top of.</li>
 				<li>This software is provided as-is, without warranty of any kind. There's no guarantee it won't corrupt your save data at some point, so export your save data as often as necessary. I have not playtested the entire game, at this stage there are very likely to be places where the game crashes before you have an opportunity to save.</li>
-				<li id="rom-install-item">This page is a PWA (Progressive Web App) which means you can save it locally on your device for an app-like experience with offline support. <button id="rom-install-btn" type="button" style="display:none">Install</button><span id="rom-install-hint" style="display:none">Tap your browser's <em>Share</em> menu and choose <strong>Add to Home Screen</strong>, </span><span id="rom-install-fallback">Open your browser's menu and press Install / Add to Home Screen.</span></li>
-			</ol><label for="rom-file" id="rom-drop">
-				<div class="primary">Drag a USA (GAFE01 Rev 0) disc image here, or click to select</div>
-				<div class="secondary">.iso · .gcm · .ciso — stays on your device</div><input id="rom-file" type="file" accept=".iso,.gcm,.ciso">
+				<li id=rom-install-item>This page is a PWA (Progressive Web App) which means you can save it locally on your device for an app-like experience with offline support. <button id=rom-install-btn type=button style=display:none>Install</button><span id=rom-install-hint style=display:none>Tap your browser's <em>Share</em> menu and choose <strong>Add to Home Screen</strong>, </span><span id=rom-install-fallback>Open your browser's menu and press Install / Add to Home Screen.</span></li>
+			</ol><label for=rom-file id=rom-drop>
+				<div class=primary>Drag a USA (GAFE01 Rev 0) disc image here, or click to select</div>
+				<div class=secondary>.iso · .gcm · .ciso — stays on your device</div><input id=rom-file type=file accept=.iso,.gcm,.ciso>
 			</label>
-			<div id="rom-runtime-status"></div>
-			<div id="rom-status"></div>
-			<div id="rom-saves">
-				<div class="rom-saves-heading">Memory card slots (optional)</div>
-				<div class="rom-saves-help">Import an existing .gci save before booting. Ignore to start a fresh save.</div>
-				<div class="rom-saves-grid">
-					<div class="rom-saves-slot" data-slot="a">
-						<div class="rom-saves-slot-label">Slot A</div>
-						<div class="checking rom-saves-slot-state"><svg viewBox="0 0 24 24" aria-hidden="true" height="14" width="14" xmlns="http://www.w3.org/2000/svg" class="status-spinner">
-								<rect height="14" width="6" x="1" y="4" fill="currentColor">
-									<animate attributeName="opacity" begin="0;SVGslota89dAd4w.end-0.25s" dur="0.75s" fill="freeze" values="1;.2" id="SVGslot9ovaHbIP"></animate>
+			<div id=rom-runtime-status></div>
+			<div id=rom-status></div>
+			<div id=rom-saves>
+				<div class=rom-saves-heading>Memory card slots (optional)</div>
+				<div class=rom-saves-help>Import an existing .gci save before booting. Ignore to start a fresh save.</div>
+				<div class=rom-saves-grid>
+					<div class=rom-saves-slot data-slot=a>
+						<div class=rom-saves-slot-label>Slot A</div>
+						<div class="checking rom-saves-slot-state"><svg viewBox="0 0 24 24" aria-hidden=true height=14 width=14 xmlns=http://www.w3.org/2000/svg class=status-spinner>
+								<rect height=14 width=6 x=1 y=4 fill=currentColor>
+									<animate attributeName=opacity begin=0;SVGslota89dAd4w.end-0.25s dur=0.75s fill=freeze values=1;.2 id=SVGslot9ovaHbIP />
 								</rect>
-								<rect height="14" width="6" x="9" y="4" fill="currentColor" opacity=".4">
-									<animate attributeName="opacity" begin="SVGslot9ovaHbIP.begin+0.15s" dur="0.75s" fill="freeze" values="1;.2"></animate>
+								<rect height=14 width=6 x=9 y=4 fill=currentColor opacity=.4>
+									<animate attributeName=opacity begin=SVGslot9ovaHbIP.begin+0.15s dur=0.75s fill=freeze values=1;.2 />
 								</rect>
-								<rect height="14" width="6" x="17" y="4" fill="currentColor" opacity=".3">
-									<animate attributeName="opacity" begin="SVGslot9ovaHbIP.begin+0.3s" dur="0.75s" fill="freeze" values="1;.2" id="SVGslota89dAd4w"></animate>
+								<rect height=14 width=6 x=17 y=4 fill=currentColor opacity=.3>
+									<animate attributeName=opacity begin=SVGslot9ovaHbIP.begin+0.3s dur=0.75s fill=freeze values=1;.2 id=SVGslota89dAd4w />
 								</rect>
 							</svg><span>Checking…</span></div>
-						<div class="rom-saves-slot-actions"><button id="rom-import-a" type="button" style="display:none" class="rom-saves-btn">Import…</button> <button id="rom-export-a" type="button" style="display:none" class="rom-saves-btn">Export</button> <button id="rom-remove-a" type="button" style="display:none" class="rom-saves-btn rom-saves-btn-secondary">Delete</button></div>
+						<div class=rom-saves-slot-actions><button id=rom-import-a type=button style=display:none class=rom-saves-btn>Import…</button> <button id=rom-export-a type=button style=display:none class=rom-saves-btn>Export</button> <button id=rom-remove-a type=button style=display:none class="rom-saves-btn rom-saves-btn-secondary">Delete</button></div>
 					</div>
-					<div class="rom-saves-slot" data-slot="b">
-						<div class="rom-saves-slot-label">Slot B</div>
-						<div class="checking rom-saves-slot-state"><svg viewBox="0 0 24 24" aria-hidden="true" height="14" width="14" xmlns="http://www.w3.org/2000/svg" class="status-spinner">
-								<rect height="14" width="6" x="1" y="4" fill="currentColor">
-									<animate attributeName="opacity" begin="0;SVGslota89dAd4w.end-0.25s" dur="0.75s" fill="freeze" values="1;.2" id="SVGslot9ovaHbIP"></animate>
+					<div class=rom-saves-slot data-slot=b>
+						<div class=rom-saves-slot-label>Slot B</div>
+						<div class="checking rom-saves-slot-state"><svg viewBox="0 0 24 24" aria-hidden=true height=14 width=14 xmlns=http://www.w3.org/2000/svg class=status-spinner>
+								<rect height=14 width=6 x=1 y=4 fill=currentColor>
+									<animate attributeName=opacity begin=0;SVGslota89dAd4w.end-0.25s dur=0.75s fill=freeze values=1;.2 id=SVGslot9ovaHbIP />
 								</rect>
-								<rect height="14" width="6" x="9" y="4" fill="currentColor" opacity=".4">
-									<animate attributeName="opacity" begin="SVGslot9ovaHbIP.begin+0.15s" dur="0.75s" fill="freeze" values="1;.2"></animate>
+								<rect height=14 width=6 x=9 y=4 fill=currentColor opacity=.4>
+									<animate attributeName=opacity begin=SVGslot9ovaHbIP.begin+0.15s dur=0.75s fill=freeze values=1;.2 />
 								</rect>
-								<rect height="14" width="6" x="17" y="4" fill="currentColor" opacity=".3">
-									<animate attributeName="opacity" begin="SVGslot9ovaHbIP.begin+0.3s" dur="0.75s" fill="freeze" values="1;.2" id="SVGslota89dAd4w"></animate>
+								<rect height=14 width=6 x=17 y=4 fill=currentColor opacity=.3>
+									<animate attributeName=opacity begin=SVGslot9ovaHbIP.begin+0.3s dur=0.75s fill=freeze values=1;.2 id=SVGslota89dAd4w />
 								</rect>
 							</svg><span>Checking…</span></div>
-						<div class="rom-saves-slot-actions"><button id="rom-import-b" type="button" style="display:none" class="rom-saves-btn">Import…</button> <button id="rom-export-b" type="button" style="display:none" class="rom-saves-btn">Export</button> <button id="rom-remove-b" type="button" style="display:none" class="rom-saves-btn rom-saves-btn-secondary">Delete</button></div>
+						<div class=rom-saves-slot-actions><button id=rom-import-b type=button style=display:none class=rom-saves-btn>Import…</button> <button id=rom-export-b type=button style=display:none class=rom-saves-btn>Export</button> <button id=rom-remove-b type=button style=display:none class="rom-saves-btn rom-saves-btn-secondary">Delete</button></div>
 					</div>
 				</div>
-				<div class="rom-saves-status" id="rom-saves-status"></div><input id="rom-saves-file" type="file" accept=".gci" style="display:none">
-			</div><button id="rom-start" type="button" disabled="">Start</button>
-		</div><button id="tc-style-swap" type="button" aria-label="Toggle touch controls" title="Toggle touch controls (simplified ↔ full)"><svg viewBox="0 0 24 24" aria-hidden="true" height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-				<path d="M11.146 15.854a1.207 1.207 0 0 1 1.708 0l1.56 1.56A2 2 0 0 1 15 18.828V21a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-2.172a2 2 0 0 1 .586-1.414zM18.828 15a2 2 0 0 1-1.414-.586l-1.56-1.56a1.207 1.207 0 0 1 0-1.708l1.56-1.56A2 2 0 0 1 18.828 9H21a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1zm-12.242-.586A2 2 0 0 1 5.172 15H3a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h2.172a2 2 0 0 1 1.414.586l1.56 1.56a1.207 1.207 0 0 1 0 1.708zM9 3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2.172a2 2 0 0 1-.586 1.414l-1.56 1.56a1.207 1.207 0 0 1-1.708 0l-1.56-1.56A2 2 0 0 1 9 5.172z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-			</svg></button> <button id="audio-toggle" type="button" aria-label="Toggle audio" title="Mute / unmute audio"><svg viewBox="0 0 24 24" aria-hidden="true" height="20" width="20" xmlns="http://www.w3.org/2000/svg" class="audio-icon-on">
-				<path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298zM16 9a5 5 0 0 1 0 6m3.364 3.364a9 9 0 0 0 0-12.728" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-			</svg><svg viewBox="0 0 24 24" aria-hidden="true" height="20" width="20" xmlns="http://www.w3.org/2000/svg" class="audio-icon-off">
-				<path d="M16 9a5 5 0 0 1 .95 2.293m2.414-5.657a9 9 0 0 1 1.889 9.96M2 2l20 20M7 7l-.587.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298V11M9.828 4.172A.686.686 0 0 1 11 4.657v.686" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-			</svg></button> <button id="fullscreen-toggle" type="button" aria-label="Toggle fullscreen" title="Enter fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true" height="20" width="20" xmlns="http://www.w3.org/2000/svg" class="fs-icon-expand">
-				<path d="m15 15l6 6M15 9l6-6m0 13v5h-5m5-13V3h-5M3 16v5h5m-5 0l6-6M3 8V3h5m1 6L3 3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-			</svg><svg viewBox="0 0 24 24" aria-hidden="true" height="20" width="20" xmlns="http://www.w3.org/2000/svg" class="fs-icon-collapse">
-				<path d="m15 15l6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9L3 3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-			</svg></button> <button id="settings-gear" type="button" aria-label="Settings" title="Open settings"><svg viewBox="0 0 24 24" aria-hidden="true" height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-				<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-					<path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0a2.34 2.34 0 0 0 3.319 1.915a2.34 2.34 0 0 1 2.33 4.033a2.34 2.34 0 0 0 0 3.831a2.34 2.34 0 0 1-2.33 4.033a2.34 2.34 0 0 0-3.319 1.915a2.34 2.34 0 0 1-4.659 0a2.34 2.34 0 0 0-3.32-1.915a2.34 2.34 0 0 1-2.33-4.033a2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path>
-					<circle cx="12" cy="12" r="3"></circle>
+				<div class=rom-saves-status id=rom-saves-status></div><input id=rom-saves-file type=file accept=.gci style=display:none>
+			</div><button id=rom-start type=button disabled>Start</button>
+		</div><button id=tc-style-swap type=button aria-label="Toggle touch controls" title="Toggle touch controls (simplified ↔ full)"><svg viewBox="0 0 24 24" aria-hidden=true height=20 width=20 xmlns=http://www.w3.org/2000/svg>
+				<path d="M11.146 15.854a1.207 1.207 0 0 1 1.708 0l1.56 1.56A2 2 0 0 1 15 18.828V21a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-2.172a2 2 0 0 1 .586-1.414zM18.828 15a2 2 0 0 1-1.414-.586l-1.56-1.56a1.207 1.207 0 0 1 0-1.708l1.56-1.56A2 2 0 0 1 18.828 9H21a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1zm-12.242-.586A2 2 0 0 1 5.172 15H3a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h2.172a2 2 0 0 1 1.414.586l1.56 1.56a1.207 1.207 0 0 1 0 1.708zM9 3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2.172a2 2 0 0 1-.586 1.414l-1.56 1.56a1.207 1.207 0 0 1-1.708 0l-1.56-1.56A2 2 0 0 1 9 5.172z" fill=none stroke=currentColor stroke-linecap=round stroke-linejoin=round stroke-width=2 />
+			</svg></button> <button id=audio-toggle type=button aria-label="Toggle audio" title="Mute / unmute audio"><svg viewBox="0 0 24 24" aria-hidden=true height=20 width=20 xmlns=http://www.w3.org/2000/svg class=audio-icon-on>
+				<path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298zM16 9a5 5 0 0 1 0 6m3.364 3.364a9 9 0 0 0 0-12.728" fill=none stroke=currentColor stroke-linecap=round stroke-linejoin=round stroke-width=2 />
+			</svg><svg viewBox="0 0 24 24" aria-hidden=true height=20 width=20 xmlns=http://www.w3.org/2000/svg class=audio-icon-off>
+				<path d="M16 9a5 5 0 0 1 .95 2.293m2.414-5.657a9 9 0 0 1 1.889 9.96M2 2l20 20M7 7l-.587.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298V11M9.828 4.172A.686.686 0 0 1 11 4.657v.686" fill=none stroke=currentColor stroke-linecap=round stroke-linejoin=round stroke-width=2 />
+			</svg></button> <button id=fullscreen-toggle type=button aria-label="Toggle fullscreen" title="Enter fullscreen"><svg viewBox="0 0 24 24" aria-hidden=true height=20 width=20 xmlns=http://www.w3.org/2000/svg class=fs-icon-expand>
+				<path d="m15 15l6 6M15 9l6-6m0 13v5h-5m5-13V3h-5M3 16v5h5m-5 0l6-6M3 8V3h5m1 6L3 3" fill=none stroke=currentColor stroke-linecap=round stroke-linejoin=round stroke-width=2 />
+			</svg><svg viewBox="0 0 24 24" aria-hidden=true height=20 width=20 xmlns=http://www.w3.org/2000/svg class=fs-icon-collapse>
+				<path d="m15 15l6 6m-6-6v4.8m0-4.8h4.8M9 19.8V15m0 0H4.2M9 15l-6 6M15 4.2V9m0 0h4.8M15 9l6-6M9 4.2V9m0 0H4.2M9 9L3 3" fill=none stroke=currentColor stroke-linecap=round stroke-linejoin=round stroke-width=2 />
+			</svg></button> <button id=settings-gear type=button aria-label=Settings title="Open settings"><svg viewBox="0 0 24 24" aria-hidden=true height=20 width=20 xmlns=http://www.w3.org/2000/svg>
+				<g fill=none stroke=currentColor stroke-linecap=round stroke-linejoin=round stroke-width=2>
+					<path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0a2.34 2.34 0 0 0 3.319 1.915a2.34 2.34 0 0 1 2.33 4.033a2.34 2.34 0 0 0 0 3.831a2.34 2.34 0 0 1-2.33 4.033a2.34 2.34 0 0 0-3.319 1.915a2.34 2.34 0 0 1-4.659 0a2.34 2.34 0 0 0-3.32-1.915a2.34 2.34 0 0 1-2.33-4.033a2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" />
+					<circle cx=12 cy=12 r=3 />
 				</g>
 			</svg></button>
-		<dialog aria-labelledby="settings-title" id="settings-menu">
-			<div class="menu-body">
-				<h2 id="settings-title">Settings</h2>
+		<dialog aria-labelledby=settings-title id=settings-menu>
+			<div class=menu-body>
+				<h2 id=settings-title>Settings</h2>
 				<h3>Saves</h3>
-				<div class="rom-saves-grid" id="settings-saves">
-					<div class="rom-saves-slot" data-slot="a">
-						<div class="rom-saves-slot-label">Slot A</div>
-						<div class="checking rom-saves-slot-state"><svg viewBox="0 0 24 24" aria-hidden="true" height="14" width="14" xmlns="http://www.w3.org/2000/svg" class="status-spinner">
-								<rect height="14" width="6" x="1" y="4" fill="currentColor">
-									<animate attributeName="opacity" begin="0;SVGslota89dAd4w.end-0.25s" dur="0.75s" fill="freeze" values="1;.2" id="SVGslot9ovaHbIP"></animate>
+				<div class=rom-saves-grid id=settings-saves>
+					<div class=rom-saves-slot data-slot=a>
+						<div class=rom-saves-slot-label>Slot A</div>
+						<div class="checking rom-saves-slot-state"><svg viewBox="0 0 24 24" aria-hidden=true height=14 width=14 xmlns=http://www.w3.org/2000/svg class=status-spinner>
+								<rect height=14 width=6 x=1 y=4 fill=currentColor>
+									<animate attributeName=opacity begin=0;SVGslota89dAd4w.end-0.25s dur=0.75s fill=freeze values=1;.2 id=SVGslot9ovaHbIP />
 								</rect>
-								<rect height="14" width="6" x="9" y="4" fill="currentColor" opacity=".4">
-									<animate attributeName="opacity" begin="SVGslot9ovaHbIP.begin+0.15s" dur="0.75s" fill="freeze" values="1;.2"></animate>
+								<rect height=14 width=6 x=9 y=4 fill=currentColor opacity=.4>
+									<animate attributeName=opacity begin=SVGslot9ovaHbIP.begin+0.15s dur=0.75s fill=freeze values=1;.2 />
 								</rect>
-								<rect height="14" width="6" x="17" y="4" fill="currentColor" opacity=".3">
-									<animate attributeName="opacity" begin="SVGslot9ovaHbIP.begin+0.3s" dur="0.75s" fill="freeze" values="1;.2" id="SVGslota89dAd4w"></animate>
+								<rect height=14 width=6 x=17 y=4 fill=currentColor opacity=.3>
+									<animate attributeName=opacity begin=SVGslot9ovaHbIP.begin+0.3s dur=0.75s fill=freeze values=1;.2 id=SVGslota89dAd4w />
 								</rect>
 							</svg><span>Checking…</span></div>
-						<div class="rom-saves-slot-actions"><button id="settings-import-a" type="button" style="display:none" class="rom-saves-btn">Import…</button> <button id="settings-export-a" type="button" style="display:none" class="rom-saves-btn">Export</button> <button id="settings-remove-a" type="button" style="display:none" class="rom-saves-btn rom-saves-btn-secondary">Delete</button></div>
+						<div class=rom-saves-slot-actions><button id=settings-import-a type=button style=display:none class=rom-saves-btn>Import…</button> <button id=settings-export-a type=button style=display:none class=rom-saves-btn>Export</button> <button id=settings-remove-a type=button style=display:none class="rom-saves-btn rom-saves-btn-secondary">Delete</button></div>
 					</div>
-					<div class="rom-saves-slot" data-slot="b">
-						<div class="rom-saves-slot-label">Slot B</div>
-						<div class="checking rom-saves-slot-state"><svg viewBox="0 0 24 24" aria-hidden="true" height="14" width="14" xmlns="http://www.w3.org/2000/svg" class="status-spinner">
-								<rect height="14" width="6" x="1" y="4" fill="currentColor">
-									<animate attributeName="opacity" begin="0;SVGslota89dAd4w.end-0.25s" dur="0.75s" fill="freeze" values="1;.2" id="SVGslot9ovaHbIP"></animate>
+					<div class=rom-saves-slot data-slot=b>
+						<div class=rom-saves-slot-label>Slot B</div>
+						<div class="checking rom-saves-slot-state"><svg viewBox="0 0 24 24" aria-hidden=true height=14 width=14 xmlns=http://www.w3.org/2000/svg class=status-spinner>
+								<rect height=14 width=6 x=1 y=4 fill=currentColor>
+									<animate attributeName=opacity begin=0;SVGslota89dAd4w.end-0.25s dur=0.75s fill=freeze values=1;.2 id=SVGslot9ovaHbIP />
 								</rect>
-								<rect height="14" width="6" x="9" y="4" fill="currentColor" opacity=".4">
-									<animate attributeName="opacity" begin="SVGslot9ovaHbIP.begin+0.15s" dur="0.75s" fill="freeze" values="1;.2"></animate>
+								<rect height=14 width=6 x=9 y=4 fill=currentColor opacity=.4>
+									<animate attributeName=opacity begin=SVGslot9ovaHbIP.begin+0.15s dur=0.75s fill=freeze values=1;.2 />
 								</rect>
-								<rect height="14" width="6" x="17" y="4" fill="currentColor" opacity=".3">
-									<animate attributeName="opacity" begin="SVGslot9ovaHbIP.begin+0.3s" dur="0.75s" fill="freeze" values="1;.2" id="SVGslota89dAd4w"></animate>
+								<rect height=14 width=6 x=17 y=4 fill=currentColor opacity=.3>
+									<animate attributeName=opacity begin=SVGslot9ovaHbIP.begin+0.3s dur=0.75s fill=freeze values=1;.2 id=SVGslota89dAd4w />
 								</rect>
 							</svg><span>Checking…</span></div>
-						<div class="rom-saves-slot-actions"><button id="settings-import-b" type="button" style="display:none" class="rom-saves-btn">Import…</button> <button id="settings-export-b" type="button" style="display:none" class="rom-saves-btn">Export</button> <button id="settings-remove-b" type="button" style="display:none" class="rom-saves-btn rom-saves-btn-secondary">Delete</button></div>
+						<div class=rom-saves-slot-actions><button id=settings-import-b type=button style=display:none class=rom-saves-btn>Import…</button> <button id=settings-export-b type=button style=display:none class=rom-saves-btn>Export</button> <button id=settings-remove-b type=button style=display:none class="rom-saves-btn rom-saves-btn-secondary">Delete</button></div>
 					</div>
 				</div>
-				<div class="rom-saves-status" id="save-status"></div><input id="import-file" type="file" accept=".gci" style="display:none">
-				<div id="settings-install-section" style="display:none">
+				<div class=rom-saves-status id=save-status></div><input id=import-file type=file accept=.gci style=display:none>
+				<div id=settings-install-section style=display:none>
 					<h3>Install</h3>
-					<p class="settings-install-help">Save this game to your device for an app-like experience with offline support.</p><button id="settings-install-btn" type="button">Install app</button>
+					<p class=settings-install-help>Save this game to your device for an app-like experience with offline support.</p><button id=settings-install-btn type=button>Install app</button>
 				</div>
 				<h3>Touch Controls</h3>
-				<div class="row"><label for="tc-opacity-range">Opacity</label> <input id="tc-opacity-range" type="range" max="80" min="10" step="5"> <span id="tc-opacity-value" style="opacity:.7;font-variant-numeric:tabular-nums;min-width:3em;text-align:right"></span></div>
+				<div class=row><label for=tc-opacity-range>Opacity</label> <input id=tc-opacity-range type=range max=80 min=10 step=5> <span id=tc-opacity-value style=opacity:.7;font-variant-numeric:tabular-nums;min-width:3em;text-align:right></span></div>
 				<h3>Display</h3>
-				<div class="row"><label for="postfx-mode-select">Filter</label> <select id="postfx-mode-select">
-						<option value="off">Off</option>
-						<option value="crt-basic">CRT Basic</option>
-						<option value="crt-full">CRT Full</option>
-						<option value="lcd">LCD</option>
-						<option value="cmyk-halftone">CMYK Halftone</option>
-						<option value="ascii">ASCII</option>
+				<div class=row><label for=postfx-mode-select>Filter</label> <select id=postfx-mode-select>
+						<option value=off>Off</option>
+						<option value=crt-basic>CRT Basic</option>
+						<option value=crt-full>CRT Full</option>
+						<option value=lcd>LCD</option>
+						<option value=cmyk-halftone>CMYK Halftone</option>
+						<option value=ascii>ASCII</option>
 					</select></div>
 				<h3>Control Assignments</h3>
-				<table class="controls">
+				<table class=controls>
 					<thead>
 						<tr>
 							<th>GameCube</th>
@@ -258,10 +266,10 @@
 							<th>Gamepad</th>
 						</tr>
 					</thead>
-					<tbody id="controls-body"></tbody>
+					<tbody id=controls-body></tbody>
 				</table>
 			</div>
-			<div class="menu-footer"><span id="build-tag" title="Build identifier">64e1f598e805</span> <button id="btn-close-menu" type="button">Close</button></div>
+			<div class=menu-footer><span id=build-tag title="Build identifier">64e1f598e805</span> <button id=btn-close-menu type=button>Close</button></div>
 		</dialog>
 		<script>
 			var statusEl = document.getElementById("status"),
@@ -817,8 +825,8 @@
 				disconnectAudio(), suspendAudio()
 			})), window.addEventListener("focus", reconnectAudio)
 		</script>
-		<script src="shell-rom.js" defer=""></script>
-		<script src="shell-saves.js" defer=""></script>
+		<script src=shell-rom.js defer></script>
+		<script src=shell-saves.js defer></script>
 		<script>
 			var menuEl = document.getElementById("settings-menu"),
 				gearEl = document.getElementById("settings-gear"),
@@ -1002,16 +1010,15 @@
 				t.innerHTML = e
 			}()
 		</script>
-		<script src="nipplejs.min.js" defer="" onload="window._nippleLoaded&amp;&amp;window._nippleLoaded()"></script>
-		<script src="shell-touch.js" defer=""></script>
-		<script src="shaders/postfx-vs.js" defer=""></script>
-		<script src="shaders/postfx-fs-ascii.js" defer=""></script>
-		<script src="shaders/postfx-fs-crt.js" defer=""></script>
-		<script src="shaders/postfx-fs-lcd.js" defer=""></script>
-		<script src="shaders/postfx-fs-halftone.js" defer=""></script>
-		<script src="shell-postfx.js" defer=""></script>
-		<script src="index.js" async=""></script>
-	
+		<script src=nipplejs.min.js defer onload=window._nippleLoaded&&window._nippleLoaded()></script>
+		<script src=shell-touch.js defer></script>
+		<script src=shaders/postfx-vs.js defer></script>
+		<script src=shaders/postfx-fs-ascii.js defer></script>
+		<script src=shaders/postfx-fs-crt.js defer></script>
+		<script src=shaders/postfx-fs-lcd.js defer></script>
+		<script src=shaders/postfx-fs-halftone.js defer></script>
+		<script src=shell-postfx.js defer></script>
+		<script src=index.js async></script>
+	</body>
 
-	<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>
+	</html>

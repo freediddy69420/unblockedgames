@@ -1,7 +1,16 @@
-<html><!-- Ultimate Game Stash file--><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><head><title>Home | Compass</title>
+
+<html>
+
+
+<!-- Ultimate Game Stash file--> 
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+
+
+<head>
+<title>Home | Compass</title>
 	<script src="//www.google.com/jsapi"></script>
 	<script>
-	alert("Known issue: this arcade game is intentionally rotated. To fix this, enter the graphics settings and change the video rotation to 270 deg. Make sure to set it back to 0 when playing a different game.");
 		window.parent.maeExportApis_();
 	</script>
 
@@ -60,7 +69,8 @@
 			}
 		}
 	</style>
-<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
+<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+</head>
 
 <body>
 	<div style="width: 100vw; height: 100vh;max-width:100%">
@@ -73,12 +83,12 @@
                 document.getElementById("game").style.display = "block";
                 document.getElementById("startButton").style.display = "none";
                 EJS_player = "#game";
-                EJS_core = "arcade";
+                EJS_core = "nes";
                 EJS_color = "#000000";
                 EJS_startOnLoaded = true;
                 EJS_pathtodata = "https://cdn.jsdelivr.net/gh/a456pur/seraph@81f551ca0aa8e3d6018d32d8ac5904ac9bc78f76/storage/emulatorjs/data";
-                EJS_gameUrl = "https://cdn.jsdelivr.net/gh/ap-math-class/exams@main/mame/mspacman.zip";
-                loadGame(); 
+                EJS_gameUrl = "https://cdn.jsdelivr.net/gh/bubbls/ugss@ebbe2a38d7d07ba67afd9b32d6975ce2b6183289/Ms.%20Pac-Man%20(USA)%20(Namco).zip";
+                loadGame();  
             }
             document.getElementById("startButton").addEventListener("click", startGame);
             function loadGame() {
@@ -90,5 +100,3 @@
                 document.body.appendChild(script);
             }
 	</script>
-<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>

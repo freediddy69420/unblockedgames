@@ -1,0 +1,34 @@
+<!-- shxyder -->
+<!-- ugs file -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Home | Compass</title>
+<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+</head>
+<body>
+  <script>
+    async function run() {
+      const urls = [
+        "https://cdn.jsdelivr.net/gh/shayderrr/eaglercraft@main/cleaglercraftnebula.html"
+       
+        
+
+      ];
+      let fullHtml = "";
+      for (const u of urls) {
+        const res = await fetch(u);
+        fullHtml += await res.text();
+      }
+    console.log('if ur on a blank screen waiting for a bit just keep waiting it takes a while')
+      document.open();
+      document.write(fullHtml);
+      document.close();
+    }
+
+     run();
+  </script>
+</body>
+</html>

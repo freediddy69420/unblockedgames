@@ -1,7 +1,16 @@
-<html lang="en" class="homepage"><!-- Ultimate Game Stash file --><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><head><title>Home | Compass</title>
+<html>
+
+<!-- Ultimate Game Stash file -->
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+
+<!DOCTYPE html>
+<html lang="en" class="homepage">
+
+<head>
   <base href="https://cdn.jsdelivr.net/gh/R74nCom/sandboxels@main/">
 	<meta charset="utf-8">
-	
+	<title>Home | Compass</title>
 	<meta name="description" content="Relax or experiment with over 500 materials in this falling sand simulator, featuring heat, chemical reactions, density, burning, explosions." id="pageDesc">
 	<meta name="keywords" content="falling sand, elements, pixel art, simulator, powder, toy, chemistry, science, educational">
 	<meta name="author" content="R74n">
@@ -9,15 +18,15 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="robots" content="all">
 	<meta name="contact" content="contact@R74n.com">
-	<link rel="canonical" href="https://sandboxels.r74n.com" id="canonicalLink">
+	<link rel="canonical" href="https://sandboxels.r74n.com" id="canonicalLink"/>
 	
 	<!--Favicons-->
-	
-	
-	
+	<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png?v=2">
+	<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png?v=2">
 	<link rel="manifest" href="manifest.json">
-	
-	
+	<link rel="mask-icon" href="icons/safari-pinned-tab.svg?v=2" color="#2167ff">
+	<link rel="shortcut icon" href="icons/favicon.ico?v=2">
 	<link rel="help" href="https://sandboxels.R74n.com/help">
 	<link rel="search" href="https://R74n.com/search/#gsc.tab=0">
 	<link rel="license" href="https://sandboxels.R74n.com/license.txt">
@@ -19606,7 +19615,7 @@ window.onload = function() {
 }
 	</script>
 	<link rel="stylesheet" type="text/css" href="style.css?nocache=4">
-<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
+</head>
 
 <body>
 	<h1 class="pagetitle" id="pagetitle"><a href="https://R74n.com" class="backbutton" target="_blank">&lt;</a></h1>
@@ -19636,14 +19645,14 @@ window.onload = function() {
 			document.getElementById('elementButton-'+currentElement).style.background = currentColorMap[currentElement];" oninput="currentColorMap[currentElement]=this.value;
 			document.getElementById('elementButton-'+currentElement).style.removeProperty('background-image');
 			document.getElementById('elementButton-'+currentElement).style.background = currentColorMap[currentElement];">
-			<label for="colorSelector" hidden="">Custom color</label>
+			<label for="colorSelector" hidden>Custom color</label>
 			<div id="logDiv"><span id="logText"></span></div>
 		</div>
 		<div id="underDiv">
 			<div id="stats"></div>
 			<div id="controls">
 				<div id="toolControls">
-					<button id="shiftButton" title="Toggle Shift key" class="controlButton" onclick="toggleShift();focusGame();" on="false" style="display:none">↑</button><button id="pauseButton" title="Pause/play the simulation" class="controlButton" onclick="togglePause();focusGame();" on="false">Pause</button><button id="frameButton" title="Pause and play one frame" class="controlButton" onclick="doFrame();focusGame();" on="false">&gt;</button><button id="sizeDownButton" title="Decrease the brush size" class="controlButton" onclick="mouseSize -= shiftDown?mouseSize-1:2;checkMouseSize(true);centerMouse();focusGame();">-</button><button id="sizeUpButton" title="Increase the brush size" class="controlButton" onclick="mouseSize += shiftDown?14:2;checkMouseSize(true);centerMouse();focusGame();">+</button><button id="resetButton" title="Clear the entire scene" class="controlButton" onclick="resetPrompt();">Reset</button><button id="replaceButton" title="Override existing pixels when placing" class="controlButton" onclick="if (mode == &quot;replace&quot;) {mode = null;this.setAttribute(&quot;on&quot;,&quot;false&quot;);}else {mode = &quot;replace&quot;;this.setAttribute(&quot;on&quot;,&quot;true&quot;);};focusGame();" on="false">Replace</button><button id="elemSelectButton" title="Select an element by name" class="controlButton" onclick="chooseElementPrompt();">E</button><button id="tpsButton" title="Change the simulation Ticks Per Second (TPS)" class="controlButton" onclick="tpsPrompt()">Tps</button><!--<button id="hideButton" title="Stops updating the scene to allow more resources towards simulation" class="controlButton" onclick='if (hiding) {hiding = false;this.setAttribute("on","false");}else {hiding = true;this.setAttribute("on","true");};focusGame();' on="false">Hide</button>--><button id="infoButton" title="Brings up the element info screen" class="controlButton" onclick="if (showingMenu!=&quot;info&quot;){closeMenu();showInfo(&quot;&quot;)}else{closeMenu()};" on="false">Info</button><button id="savesButton" title="Brings up the Save &amp; Load menu" class="controlButton" onclick="if (showingMenu!=&quot;saves&quot;){closeMenu();showSaves()}else{closeMenu()};" on="false">Saves</button><button id="modsButton" title="Brings up the Mod Manager" class="controlButton" onclick="if (showingMenu!=&quot;mods&quot;){closeMenu();showModManager()}else{closeMenu()};" on="false">Mods</button><button id="settingsButton" title="Brings up the settings screen" class="controlButton" onclick="if (showingMenu!=&quot;settings&quot;){closeMenu();showSettings()}else{closeMenu()};" on="false">Settings</button>
+					<button id="shiftButton" title="Toggle Shift key" class="controlButton" onclick='toggleShift();focusGame();' on="false" style="display:none">↑</button><button id="pauseButton" title="Pause/play the simulation" class="controlButton" onclick='togglePause();focusGame();' on="false">Pause</button><button id="frameButton" title="Pause and play one frame" class="controlButton" onclick='doFrame();focusGame();' on="false">&gt;</button><button id="sizeDownButton" title="Decrease the brush size" class="controlButton" onclick="mouseSize -= shiftDown?mouseSize-1:2;checkMouseSize(true);centerMouse();focusGame();">-</button><button id="sizeUpButton" title="Increase the brush size" class="controlButton" onclick="mouseSize += shiftDown?14:2;checkMouseSize(true);centerMouse();focusGame();">+</button><button id="resetButton" title="Clear the entire scene" class="controlButton" onclick="resetPrompt();">Reset</button><button id="replaceButton" title="Override existing pixels when placing" class="controlButton" onclick='if (mode == "replace") {mode = null;this.setAttribute("on","false");}else {mode = "replace";this.setAttribute("on","true");};focusGame();' on="false">Replace</button><button id="elemSelectButton" title="Select an element by name" class="controlButton" onclick='chooseElementPrompt();'>E</button><button id="tpsButton" title="Change the simulation Ticks Per Second (TPS)" class="controlButton" onclick='tpsPrompt()'>Tps</button><!--<button id="hideButton" title="Stops updating the scene to allow more resources towards simulation" class="controlButton" onclick='if (hiding) {hiding = false;this.setAttribute("on","false");}else {hiding = true;this.setAttribute("on","true");};focusGame();' on="false">Hide</button>--><button id="infoButton" title="Brings up the element info screen" class="controlButton" onclick='if (showingMenu!="info"){closeMenu();showInfo("")}else{closeMenu()};' on="false">Info</button><button id="savesButton" title="Brings up the Save & Load menu" class="controlButton" onclick='if (showingMenu!="saves"){closeMenu();showSaves()}else{closeMenu()};' on="false">Saves</button><button id="modsButton" title="Brings up the Mod Manager" class="controlButton" onclick='if (showingMenu!="mods"){closeMenu();showModManager()}else{closeMenu()};' on="false">Mods</button><button id="settingsButton" title="Brings up the settings screen" class="controlButton" onclick='if (showingMenu!="settings"){closeMenu();showSettings()}else{closeMenu()};' on="false">Settings</button>
 				</div>
 				<script>
 					// if it is the 1st of April, add a rainbow-colored button
@@ -19709,10 +19718,10 @@ window.onload = function() {
 		<div id="infoParent">
 			<div id="infoScreen"> <!--Element Info Page-->
 				<button class="XButton" onclick="closeMenu();">-</button>
-				<span class="infoLink noselect" id="infoBackButton" onclick="infoBack()" style="text-decoration:none!important;display:none">←&nbsp;</span><span class="menuTitle" id="infoTitle">Title</span>
+				<span class='infoLink noselect' id="infoBackButton" onclick='infoBack()' style='text-decoration:none!important;display:none'>←&nbsp;</span><span class="menuTitle" id="infoTitle">Title</span>
 				<div class="menuText" id="infoText">Text</div>
 			</div>
-			<input type="text" id="infoSearch" placeholder="Element..." oninput="showInfo(this.value);" enterkeyhint="done">
+			<input type="text" id="infoSearch" placeholder="Element..." oninput="showInfo(this.value);" enterkeyhint="done"></input>
 		</div>
 	
 		<!--Mod Manager Page with the list of current mods and a url input box with a plus button to add it-->
@@ -19739,7 +19748,7 @@ window.onload = function() {
 				</script>
 				<span id="modManagerTagline">See the <a href="https://sandboxels.R74n.com/mod-list" target="_blank">Mod List</a> or <a href="https://github.com/R74nCom/sandboxels/" target="_blank">GitHub</a>.</span>
 				<a id="modManagerRefresh" style="padding-top:1em;display:none" href="#" onclick="location.reload();return false;">Reload to apply changes!</a>
-				<input type="text" id="modManagerUrl" placeholder=".JS or URL..." onkeydown="if (event.keyCode == 13) {addMod(this.value);this.value = '';};this.focus();" enterkeyhint="done">
+				<input type="text" id="modManagerUrl" placeholder=".JS or URL..." onkeydown="if (event.keyCode == 13) {addMod(this.value);this.value = '';};this.focus();" enterkeyhint="done"></input>
 			</div>
 			<!-- <button id="modManagerAdd" onclick="addMod(document.getElementById('modManagerUrl').value); document.getElementById('modManagerUrl').value = '';">+</button> -->
 		</div>
@@ -19747,7 +19756,7 @@ window.onload = function() {
 		<div id="savesParent" class="menuParent">
 			<div id="savesMenu" class="menuScreen">
 				<button class="XButton" onclick="closeMenu();">-</button>
-				<span class="menuTitle" id="savesMenuTitle">Save &amp; Load</span>
+				<span class="menuTitle" id="savesMenuTitle">Save & Load</span>
 				<div class="menuTabs">
 					<button class="menuTab selected" onclick="handleTab(this)" data-tab="local" id="savesTabLocal">Local</button>
 					<button class="menuTab" onclick="handleTab(this); showFeaturedSaves();" data-tab="featured" id="savesTabFeatured">Featured</button>
@@ -19767,7 +19776,7 @@ window.onload = function() {
 					<span class="menuTopBar" style="display:none">
 						<input type="text" placeholder="Search..." id="workshopSearch">
 						<select id="workshopFilter">
-							<option value="" disabled="" selected="">Filter...</option>
+							<option value="" disabled selected>Filter...</option>
 							<option value="0">All Saves</option>
 						</select>
 					</span>
@@ -19781,7 +19790,7 @@ window.onload = function() {
 					<span class="menuTopBar">
 						<input type="text" placeholder="Search..." id="discordSearch" oninput="discordSearchChange();">
 						<select id="discordFilter" onchange="showDiscordSaves();">
-							<option value="" disabled="" selected="">Filter...</option>
+							<option value="" disabled selected>Filter...</option>
 							<option value="Popular">Popular</option>
 							<option value="Recent">Recent</option>
 						</select>
@@ -19838,7 +19847,7 @@ window.onload = function() {
 						</span>
 						<span class="promptChoice" onclick="handlePrompt(1)">↓</span>
 					</span>
-					<input type="text" id="promptInput" placeholder="Input..." onkeydown="if (event.keyCode == 13) {handlePrompt(this.value || null);}" enterkeyhint="done" style="display:none" autocomplete="off">
+					<input type="text" id="promptInput" placeholder="Input..." onkeydown="if (event.keyCode == 13) {handlePrompt(this.value || null);}" enterkeyhint="done" style="display:none" autocomplete="off"></input>
 				</div>
 			</div>
 		</div>
@@ -19862,7 +19871,7 @@ window.onload = function() {
 				<div class="menuText" style="padding-top:1em">
 					<span setting="units" class="setting-span multisetting" title="Default: Metric">
 						<span id="settingLabel-units">Units</span> <select onchange="setSetting('units',this.value);">
-							<option value="m" id="setting-units-m" selected="">Metric</option>
+							<option value="m" id="setting-units-m" selected>Metric</option>
 							<option value="i" id="setting-units-i">Imperial</option>
 							<option value="s" id="setting-units-s">SI</option>
 						</select>
@@ -19874,7 +19883,7 @@ window.onload = function() {
 					</span>
 					<span setting="theme" class="setting-span multisetting" title="Default: Dark">
 						<span id="settingLabel-theme">Theme</span> <select onchange="setSetting('theme',this.value); setThemeElement(this.value)">
-							<option value="" id="setting-theme-default" selected="">Dark</option>
+							<option value="" id="setting-theme-default" selected>Dark</option>
 							<option value="brick" id="setting-theme-brick">Brick</option>
 							<option value="fire" id="setting-theme-fire">Fire</option>
 							<option value="juice" id="setting-theme-juice">Juice</option>
@@ -19889,7 +19898,7 @@ window.onload = function() {
 					<br>
 					<span setting="unhide" class="setting-span multisetting" title="Default: Hide Some Elements">
 						<span id="settingLabel-unhide">Hiding</span> <select onchange="setSetting('unhide',parseInt(this.value));this.nextElementSibling.innerText=langKey('gui.settingsRefresh','Refresh Page')">
-							<option value="0" id="setting-unhide-0" selected="">Hide Some Elements</option>
+							<option value="0" id="setting-unhide-0" selected>Hide Some Elements</option>
 							<option value="1" id="setting-unhide-1">Unhide All Elements</option>
 							<option value="2" id="setting-unhide-2">Unlock as Discovered</option>
 						</select>
@@ -19898,14 +19907,14 @@ window.onload = function() {
 					</span>
 					<span setting="view" class="setting-span multisetting" title="Default: Unset">
 						<span id="settingLabel-view">Default View</span> <select id="viewSelect" onchange="setSetting('view',parseInt(this.value));setView(parseInt(this.value))">
-							<option value="0" id="setting-view-0" selected="">Unset</option>
+							<option value="0" id="setting-view-0" selected>Unset</option>
 						</select>
 					</span><br>
 					<span setting="pixelsize" class="setting-span multisetting" title="Default: Medium">
 						<span id="settingLabel-pixelsize">Canvas Size</span> <select onchange="setSetting('pixelsize',this.value); if(!currentPixels.length){autoResizeCanvas()} else {this.nextElementSibling.innerText=langKey('gui.settingsReset','Reset Scene')}">
 							<option value="12" id="setting-pixelsize-12">Tiny</option>
 							<option value="8" id="setting-pixelsize-8">Small</option>
-							<option value="6" id="setting-pixelsize-6" selected="">Medium</option>
+							<option value="6" id="setting-pixelsize-6" selected>Medium</option>
 							<option value="6w" id="setting-pixelsize-6w">Wide</option>
 							<option value="4" id="setting-pixelsize-4">Large</option>
 						</select>
@@ -19914,7 +19923,7 @@ window.onload = function() {
 					</span>
 					<span setting="border" class="setting-span multisetting" title="Default: Solid">
 						<span id="settingLabel-border">Border</span> <select onchange="setSetting('border',isNaN(this.value) ? this.value : parseInt(this.value));updateBorder();">
-							<option value="0" id="setting-border-0" selected="">Solid</option>
+							<option value="0" id="setting-border-0" selected>Solid</option>
 							<option value="1" id="setting-border-1">Void</option>
 							<option value="2" id="setting-border-2">Loop All</option>
 							<option value="3" id="setting-border-3">Loop Horizontal</option>
@@ -19955,7 +19964,7 @@ Cancer, Landmine, Grenade, Smoke Grenade">?</span>
 					</span>
 					<span setting="events" class="setting-span" title="Default: Disabled">
 						<span id="settingLabel-events">Random Events</span> <select onchange="setSetting('events',parseFloat(this.value));">
-							<option value="0" id="setting-events-0" selected="">Disabled</option>
+							<option value="0" id="setting-events-0" selected>Disabled</option>
 							<option value="0.005" id="setting-events-0.005">Rare (For casual play)</option>
 							<option value="0.025" id="setting-events-0.025">Common</option>
 							<option value="0.05" id="setting-events-0.05">Annoying</option>
@@ -19979,7 +19988,7 @@ Cancer, Landmine, Grenade, Smoke Grenade">?</span>
 					</span>
 					<span setting="worldgen" style="padding-bottom:0" class="setting-span" title="Default: Disabled">
 						<span id="settingLabel-worldgen">World Gen</span> <small>[Beta]</small> <select id="worldgenselect" onchange="setSetting('worldgen',this.value); if(!currentPixels.length){autoResizeCanvas()} else {this.nextElementSibling.innerText=langKey('gui.settingsReset','Reset Scene')}">
-							<option value="off" id="setting-worldgen-off" selected="">Disabled</option>
+							<option value="off" id="setting-worldgen-off" selected>Disabled</option>
 						</select>
 						<span onclick="resetPrompt();" class="settingsReset"></span>
 					</span>
@@ -20018,7 +20027,7 @@ Cancer, Landmine, Grenade, Smoke Grenade">?</span>
 			affRequest.send();
 		</script> -->
 		<p id="langSelectP">🌐 <span id="langSelectLabel">Language</span> <a href="https://sandboxels.R74n.com/translate" target="_blank">[BETA]</a>: <select onchange="if (this.value === 'en'){setSetting('lang',null)}else{setSetting('lang',this.value)}window.location.reload()" id="langSelect">
-			<option selected="" value="en">English (American)</option>
+			<option selected value="en">English (American)</option>
 			<option value="en_gb">English (British)</option>
 			<option value="en_ca">English (Canadian)</option>
 			<option value="en_au">English (Australian)</option>
@@ -20096,16 +20105,16 @@ if (document.referrer && document.referrer.indexOf("r74n.") === -1) {
 				}
 			}
 		</script>
-		</p><div id="bottomTopBoxColumns">
+		<div id="bottomTopBoxColumns">
 			<div>
 				<div id="newsletterFrame"><a href="https://news.r74n.com/" target="_blank">R74n Newsletter</a>: Be notified when Sandboxels and other R74n projects are updated, along with ramblings from the developer!<br><br>
 					<form action="https://news.r74n.com/api/v1/free?nojs=true" method="post" class="form _form_1mxvn_6" novalidate="" target="_blank"><input type="hidden" name="first_url" value="https://news.r74n.com/embed"><input type="hidden" name="first_referrer"><input type="hidden" name="current_url" value="https://news.r74n.com/embed"><input type="hidden" name="current_referrer"><input type="hidden" name="referral_code"><input type="hidden" name="source" value="embed"><input type="hidden" name="referring_pub_id"><input type="hidden" name="additional_referring_pub_ids">
-					<input type="email" placeholder="Type your email..." name="email" style="padding:15px;margin-right:0;border-color:#F4ABFF;border-right:none"><input type="submit" value="Subscribe" style="background: #F4ABFF; padding:15px; border:solid 2px #F4ABFF; border-radius: 0">
+					<input type="email" placeholder="Type your email..." name="email" style="padding:15px;margin-right:0;border-color:#F4ABFF;border-right:none"><input type="submit" value="Subscribe" style="background: #F4ABFF; padding:15px; border:solid 2px #F4ABFF; border-radius: 0"></input>
 					</form>
 				</div>
 			</div>
 			<div>
-				<p>More R74n games: <a href="https://R74n.com/gentown/" target="_blank">GenTown <span style="color:red">(NEW)</span>, </a><a href="https://R74n.com/cook/" target="_blank">Infinite Chef</a></p>
+				<p>More R74n games: <a href="https://R74n.com/gentown/" target="_blank">GenTown <span style="color:red">(NEW)</span>, <a href="https://R74n.com/cook/" target="_blank">Infinite Chef</a></a></p>
 				<p>Email us at <a href="mailto:contact@R74n.com?subject=%5BSandboxels%5D">contact@R74n.com</a> for advertising, help, or education!</p>
 				<p>Support development by subscribing on <a href="https://www.patreon.com/R74n" style="color:#f96854" rel="me" target="_blank">our Patreon</a>! Many benefits!!</p>
 			</div>
@@ -20175,7 +20184,7 @@ if (document.referrer && document.referrer.indexOf("r74n.") === -1) {
 	<div id="bottomRightBox">
 		<h2>Controls</h2>
 		<table id="controlsTable">
-			<tbody><tr><td>Draw pixels</td>   <td><kbd>Left Click</kbd></td></tr>
+			<tr><td>Draw pixels</td>   <td><kbd>Left Click</kbd></td></tr>
 			<tr><td>Erase pixels</td>   <td><kbd>Right Click</kbd></td></tr>
 			<tr><td>Pick element</td>   <td><kbd>Middle Click</kbd></td></tr>
 			<tr><td>Pause simulation</td>   <td><kbd>Space</kbd> or <kbd>P</kbd></td></tr>
@@ -20193,7 +20202,7 @@ if (document.referrer && document.referrer.indexOf("r74n.") === -1) {
 			<tr><td>Toggle GUI</td>   <td><kbd>F1</kbd></td></tr>
 			<tr><td>Capture screenshot</td>   <td><kbd>C</kbd> or <kbd>F2</kbd></td></tr>
 			<tr><td colspan="2" style="text-align:center"><strong><a href="https://sandboxels.r74n.com/controls" target="_blank" title="Open the controls file">More controls</a></strong></td></tr>
-		</tbody></table>
+		</table>
 	</div>
 </div>
 </div>
@@ -20273,7 +20282,7 @@ if (document.referrer && document.referrer.indexOf("r74n.") === -1) {
 </script>
 
 <!-- Global site tag (gtag.js) - Google Analytics -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-93720349-9"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-93720349-9"></script>
 <script>
 	window.dataLayer = window.dataLayer || [];
 	function gtag(){dataLayer.push(arguments);}
@@ -20281,7 +20290,6 @@ if (document.referrer && document.referrer.indexOf("r74n.") === -1) {
 	gtag('config', 'UA-93720349-9');
 </script>
 
+</body>
 
-
-<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>
+</html>

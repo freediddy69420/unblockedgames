@@ -1,23 +1,36 @@
-<!DOCTYPE html><html style="height: 100%;"><head><title>Home | Compass</title>
+<!DOCTYPE html>
+<html style="height: 100%;">
+  <head>
     <base href="https://cdn.jsdelivr.net/gh/eazy-man/shHH@main/justaplatformerstuff/editor1/">
-    
-    
-    <link rel="stylesheet" href="../shared/game.css">
-    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="HandheldFriendly" content="true">
-    <meta name="description" content="'just a level editor', a versatile level editor for the minimalistic platformer, 'just a platformer', created by TheTastyPi.">
-    <meta name="author" content="TheTastyPi">
+    <title>Home | Compass</title>
+    <link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+    <link rel="stylesheet" href="../shared/game.css" />
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="HandheldFriendly" content="true" />
+    <meta
+      name="description"
+      content="'just a level editor', a versatile level editor for the minimalistic platformer, 'just a platformer', created by TheTastyPi."
+    />
+    <meta name="author" content="TheTastyPi" />
 
-    <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
-  <body onresize="adjustLevelSize()" onload="init()" ;="" style="
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body
+    onresize="adjustLevelSize()"
+    onload="init()"
+    ;
+    style="
       height: 100%;
       margin: 0;
       overflow: hidden;
       background: #eeeeee;
       font-family: monospace;
-    ">
+    "
+  >
     <div id="background" style="position: absolute; background: #ffffff;"></div>
     <canvas id="bgLayer" style="position: absolute;"></canvas>
     <canvas id="playerLayer" style="position: absolute;"></canvas>
@@ -32,23 +45,35 @@
     <div id="timer" style="background:#FFFFFF88; text-align: center;">
       00:00:00
     </div>
-    <div id="mobileControlsLeft" style="position: absolute; bottom: max(20%, 125px); left: 0;"></div>
-    <div id="mobileControls" style="position: absolute; bottom: max(20%, 125px); right: 0;"></div>
-    <div id="mobileControlsTop" style="position: absolute; top: 0; right: 0; display: none;">
+    <div
+      id="mobileControlsLeft"
+      style="position: absolute; bottom: max(20%, 125px); left: 0;"
+    ></div>
+    <div
+      id="mobileControls"
+      style="position: absolute; bottom: max(20%, 125px); right: 0;"
+    ></div>
+    <div
+      id="mobileControlsTop"
+      style="position: absolute; top: 0; right: 0; display: none;"
+    >
       <button id="moreBtn" onclick="openMoreMenu()">...</button>
     </div>
-    <div id="infoParent" style="position: absolute; background: #ffffff88; max-width: 350px; top: 0;">
+    <div
+      id="infoParent"
+      style="position: absolute; background: #ffffff88; max-width: 350px; top: 0;"
+    >
       <span id="info">
-        [INFO]<br>
-        Width: <span id="lvlWidth">9</span><br>
-        Height: <span id="lvlHeight">9</span><br>
-        <span id="posText">Mouse</span> Position: <span id="mousePos"></span><br>
-        Death Count: <span id="deathCount">0</span><br>
-        Tooltips: <span id="showTooltips">ON</span><br>
-        Show Subblocks: <span id="showSubblock">ON</span><br>
-        False Textures: <span id="falseTexture">ON</span><br>
-        Mini Block: <span id="miniBlock">OFF</span><br>
-        Coins: <span id="coins">0</span><br>
+        [INFO]<br />
+        Width: <span id="lvlWidth">9</span><br />
+        Height: <span id="lvlHeight">9</span><br />
+        <span id="posText">Mouse</span> Position: <span id="mousePos"></span><br />
+        Death Count: <span id="deathCount">0</span><br />
+        Tooltips: <span id="showTooltips">ON</span><br />
+        Show Subblocks: <span id="showSubblock">ON</span><br />
+        False Textures: <span id="falseTexture">ON</span><br />
+        Mini Block: <span id="miniBlock">OFF</span><br />
+        Coins: <span id="coins">0</span><br />
       </span>
       <span id="controlNotice">
         Press <span class="key">2</span> to view keybind info
@@ -58,7 +83,9 @@
         <div id="luaConsole"></div>
       </div>
     </div>
-    <div id="blockSelect" style="
+    <div
+      id="blockSelect"
+      style="
         position: absolute;
         bottom: 0;
         width: 100%;
@@ -68,16 +95,22 @@
         text-align: center;
         background: #ffffff88;
         transform-origin: bottom left;
-      "></div>
-    <div id="textBlockText" style="
+      "
+    ></div>
+    <div
+      id="textBlockText"
+      style="
         position: absolute;
         background: #00000088;
         color: #ffffff;
         display: none;
         transform: translate(-50%, -50%);
         white-space: pre-wrap;
-      "></div>
-    <div id="editProperty" style="
+      "
+    ></div>
+    <div
+      id="editProperty"
+      style="
         position: absolute;
         background: #00000088;
         color: #ffffff;
@@ -85,8 +118,11 @@
         left: 50%;
         top: 50%;
         transform: translate(-50%, -50%);
-      "></div>
-    <div id="editProperty2" style="
+      "
+    ></div>
+    <div
+      id="editProperty2"
+      style="
         position: absolute;
         background: #00000088;
         color: #ffffff;
@@ -94,8 +130,11 @@
         left: 50%;
         top: 50%;
         transform: translate(-50%, -50%);
-      "></div>
-    <div id="saveMenu" style="
+      "
+    ></div>
+    <div
+      id="saveMenu"
+      style="
         position: absolute;
         background: #00000088;
         color: #ffffff;
@@ -105,7 +144,8 @@
         transform: translate(-50%, -50%);
         max-height: 100%;
         overflow: scroll;
-      ">
+      "
+    >
       <div id="saveList" style="height: 90%;"></div>
       <div id="saveBottom" style="text-align: right; height: 10%;">
         <button id="addSaveButton" onclick="addSave()">Add Save</button>
@@ -121,7 +161,9 @@
         <button id="closeButton" onclick="toggleSaveMenu()">Close</button>
       </div>
     </div>
-    <div id="codeMenu" style="
+    <div
+      id="codeMenu"
+      style="
         position: absolute;
         background: #00000088;
         color: #ffffff;
@@ -130,14 +172,17 @@
         top: 50%;
         transform: translate(-50%, -50%);
         max-height: 100%;
-      ">
+      "
+    >
       This is code in the programming language Lua.<br>
       <a href="https://github.com/TheTastyPi/just-a-platformer/blob/main/lua-docs.md" style="color: aqua;">See the docs!</a>
       <button onclick="updateCode()">Run Code</button>
       <button id="closeButton" onclick="toggleCodeMenu()">Close</button><br>
       <wc-monaco-editor font-size="20px" language="lua" style="width: 800px; height: 600px; border: 1px solid grey"></wc-monaco-editor>
     </div>
-    <div id="mobileSizeMenu" style="
+    <div
+      id="mobileSizeMenu"
+      style="
         position: absolute;
         background: #00000088;
         color: #ffffff;
@@ -146,26 +191,27 @@
         top: 50%;
         transform: translate(-50%, -50%);
         padding: 5px;
-      ">
+      "
+    >
       <form id="mobileSizeForm">
         <p>
           This expands/shrinks the level. Select a direction and operation, then
           click "Confirm"
         </p>
         <div>
-          <input type="radio" id="up" name="dir" value="Up" checked="">
+          <input type="radio" id="up" name="dir" value="Up" checked />
           <label for="up">Up</label>
-          <input type="radio" id="down" name="dir" value="Down">
+          <input type="radio" id="down" name="dir" value="Down" />
           <label for="down">Down</label>
-          <input type="radio" id="left" name="dir" value="Left">
+          <input type="radio" id="left" name="dir" value="Left" />
           <label for="left">Left</label>
-          <input type="radio" id="right" name="dir" value="Right">
+          <input type="radio" id="right" name="dir" value="Right" />
           <label for="right">Right</label>
         </div>
         <div>
-          <input type="radio" id="more" name="type" value="more" checked="">
+          <input type="radio" id="more" name="type" value="more" checked />
           <label for="more">Expand</label>
-          <input type="radio" id="less" name="type" value="less">
+          <input type="radio" id="less" name="type" value="less" />
           <label for="less">Shrink</label>
         </div>
         <div>
@@ -290,33 +336,36 @@
     </div>
     <div id="mainInfo">
       <div>
-        "just a level editor"<br>
-        Made by <a href="https://thetastypi.github.io/">TheTastyPi</a> with some contributions by <a href="https://yhvr.me">Yhvr</a><br>
-        <br>
-        A level editor for<br>
-        "just a platformer"<br>
-        <br>
-        Difficulties<br>
+        "just a level editor"<br />
+        Made by <a href="https://thetastypi.github.io/">TheTastyPi</a> with some contributions by <a href="https://yhvr.me">Yhvr</a><br />
+        <br />
+        A level editor for<br />
+        "just a platformer"<br />
+        <br />
+        Difficulties<br />
         <a href="../easier/index.html">EZR</a> | <a href="../easy/index.html">EZ</a> | <a href="../index.html">Normal</a> |
-        <a href="../hard/index.html">HARD</a> <br>
-        <br>
-        <a href="../options.html">Options</a> <br>
+        <a href="../hard/index.html">HARD</a> <br />
+        <br />
+        <a href="../options.html">Options</a> <br />
         <a href="https://discord.gg/zVpdcuaXYF">Discord Server</a>
       </div>
     </div>
     <button id="infoOpen" onclick="openInfo();">
       More
     </button>
-    <div id="tooltip" style="
+    <div
+      id="tooltip"
+      style="
         position: absolute;
         background: #00000088;
         color: #ffffff;
         display: none;
         white-space: pre-wrap;
         pointer-events: none;
-      "></div>
-    <input type="file" id="fileExport" accept=".txt" multiple="" style="display: none;">
-  
+      "
+    ></div>
+    <input type="file" id="fileExport" accept=".txt" multiple style="display: none;" />
+  </body>
   <script src="draw.js"></script>
   <script src="../shared/optionsLoader.js"></script>
 
@@ -324,11 +373,9 @@
   <script src="https://cdn.jsdelivr.net/npm/fengari-web@0.1.4/dist/fengari-web.js"></script>
   <script src="lua/flua.js"></script>
   <script src="lua/lz-string.js"></script>
-  <script defer="" src="main.js"></script>
-  <script defer="" src="control.js"></script>
-  <script defer="" src="lua/api.js"></script>
-  <script defer="" src="mobile.js"></script>
-  <script defer="" src="../shared/mobileCore.js"></script>
-
-<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>
+  <script defer src="main.js"></script>
+  <script defer src="control.js"></script>
+  <script defer src="lua/api.js"></script>
+  <script defer src="mobile.js"></script>
+  <script defer src="../shared/mobileCore.js"></script>
+</html>

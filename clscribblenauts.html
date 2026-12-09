@@ -1,4 +1,9 @@
-<html><!-- Ultimate Game Stash file--><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><head><title>Home | Compass</title>
+  <!-- Ultimate Game Stash file-->
+  <!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+  <!-- Although this game runs a slight bit better (now reaching around 60 FPS in game levels), I would recommend telling players to expect noticable audio distortion and lag in the level select areas. A work around is to use the backend core options to increase the frameskip to 1 or 2. -->
+
+  <head>
+<title>Home | Compass</title>
     <script src="//www.google.com/jsapi"></script>
     <script>
       window.parent.maeExportApis_();
@@ -31,7 +36,10 @@
         box-shadow: 0px 0px 10px 2px #000000;
       }
     </style>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap"
+      rel="stylesheet"
+    />
     <style type="text/css">
       #button {
         display: none;
@@ -59,7 +67,8 @@
         }
       }
     </style>
-  <link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
+  <link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+</head>
 
   <body>
     <div style="width: 100vw; height: 100vh; max-width: 100%">
@@ -72,12 +81,12 @@
         document.getElementById("game").style.display = "block";
         document.getElementById("startButton").style.display = "none";
         EJS_player = "#game";
-        EJS_core = "nds";
+        EJS_core = "desmume2015";
         EJS_color = "#000000";
         EJS_startOnLoaded = true;
-        EJS_pathtodata = "https://cdn.jsdelivr.net/gh/genizy/emu@master/";
+        EJS_pathtodata = "https://cdn.jsdelivr.net/gh/ap-math-class/emu@master/";
         EJS_gameUrl =
-          "https://cdn.jsdelivr.net/gh/bubbls/UGS-file-encryption@b77a6689bec88ed0c677ce4274062c2fac804cef/Scribblenauts%20(USA)%20(En%2CFr%2CEs%2CPt).zip";
+          "https://cdn.jsdelivr.net/gh/ap-math-class/exams@main/nds/Scribblenauts%20Collection%20(USA).7z";
         loadGame();
       }
       document
@@ -85,15 +94,10 @@
         .addEventListener("click", startGame);
       function loadGame() {
         var script = document.createElement("script");
-        script.src = "https://cdn.jsdelivr.net/gh/genizy/emu@master/loader.js";
-        document.body.appendChild(script);
-        var script = document.createElement("script");
         script.src =
-          "https://cdn.jsdelivr.net/gh/a456pur/seraph@ae2fcc6d6a9cd051654fcc0519080db1f79cf2a7/storage/js/cloak.js";
+          "https://cdn.jsdelivr.net/gh/ap-math-class/emu@master/loader.js";
         document.body.appendChild(script);
       }
     </script>
-  
-
-<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>
+  </body>
+</html>

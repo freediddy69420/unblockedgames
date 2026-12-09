@@ -1,4 +1,4 @@
-<html><head><title>Home | Compass</title><base id="baseTag" href="https://web-dashers.github.io/">
+<base id="baseTag" href="https://web-dashers.github.io/">
 <script>
     launch();
 
@@ -9,7 +9,8 @@
             fetch("https://cdn.jsdelivr.net/gh/web-dashers/web-dashers.github.io@main/index.html?t=" + Date.now())
                 .then(res => res.text())
                 .then(html => {
-                    // Inject <base> directly into <head> BEFORE parsing
+                    // Inject <base> directly into <head>
+<title>Home | Compass</title> BEFORE parsing
                     if (html.includes("<head>")) {
                         html = html.replace(
                             "<head>",
@@ -30,5 +31,3 @@
         }
     }
 </script>
-<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head><body><script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>

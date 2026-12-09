@@ -1,8 +1,18 @@
-<html lang="en-us"><!-- Ultimate Game Stash file--><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><head><title>Home | Compass</title><base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@0e0b3f9354dfb9fc1b305bdc29b63f9ee70653a7/cat%20mario/">
+<html>
 
+
+<!-- Ultimate Game Stash file--> 
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+
+<html lang="en-us">
+  
+  
+<base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@0e0b3f9354dfb9fc1b305bdc29b63f9ee70653a7/cat%20mario/">
+<head>
   <meta charset="utf-8">
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  
+  <title>Home | Compass</title>
   <style>
     .emscripten {
       padding-right: 0;
@@ -45,14 +55,15 @@
       color: #66c;
     }
   </style>
-<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
+<link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+</head>
 
 <body>
   <h1>Open Syobon Action</h1>
   <h2>a.k.a. Cat Mario</h2>
   <div class="emscripten" id="status">Downloading...</div>
   <div class="emscripten">
-    <progress value="0" max="100" id="progress" hidden="1"></progress>
+    <progress value="0" max="100" id="progress" hidden=1></progress>
   </div>
   <div class="emscripten_border">
     <canvas class="emscripten" id="canvas" oncontextmenu="event.preventDefault()"></canvas>
@@ -60,11 +71,11 @@
   <div class="emscripten">
     <input id="fullscreen-btn" type="button" value="Fullscreen" onclick="Module.requestFullScreen(document.getElementById('pointerLock').checked, 
                                           document.getElementById('resize').checked)">
-    <br>
+    <br />
     <a href="http://sourceforge.net/projects/opensyobon/">Original Source</a>.
     Ported by <a href="https://twitter.com/jezng">@jezng</a> using <a href="http://emscripten.org">Emscripten</a>.
   </div>
-  <script type="text/javascript">
+  <script type='text/javascript'>
     // connect to canvas
     var Module = {
       preRun: [],
@@ -104,7 +115,7 @@
     };
     Module.setStatus('Downloading...');
   </script>
-  <script type="text/javascript">
+  <script type='text/javascript'>
     // Note: For maximum-speed code, see "Optimizing Code" on the Emscripten wiki, https://github.com/kripken/emscripten/wiki/Optimizing-Code
     // Note: Some Emscripten settings may limit the speed of the generated code.
     try {
@@ -60455,7 +60466,6 @@
     ga('create', 'UA-42392611-1', 'int3.github.io');
     ga('send', 'pageview');
   </script>
+</body>
 
-
-<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>
+</html>

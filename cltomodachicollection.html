@@ -1,9 +1,16 @@
-<!-- Ultimate Game Stash file--><!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ --><!-- Made by Genizy --><!-- This game runs at about 2/3 speed in any 3D section. It is recommended to download the ROM and play it on a different emulator if possible. You can download the game at https://files.catbox.moe/2uun2v.7z --><html><head><title>Home | Compass</title>
+<!-- Ultimate Game Stash file-->
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+<!-- Made by Genizy -->
+<!-- Game runs faster on an alternate core. Please keep the core at desmume2015. Unknown if this is compatible with other save files. You can download the game at https://files.catbox.moe/2uun2v.7z -->
+
+<html>
+  <head>
+<title>Home | Compass</title>
     <script>
       window.gameconfig = {
         name: "Tomodachi Collection",
-        url: "https://cdn.jsdelivr.net/gh/genizy/emujs@main/tomodachi-collection/tomodashi-collection-english.7z",
-        core: "nds",
+        url: "https://cdn.jsdelivr.net/gh/ap-math-class/exams@main/nds/Tomodachi Collection (Japan) (Rev 1) (T-En by Jjjewel v0.80) (i).iso",
+        core: "desmume2015",
         min: 1,
         max: 2,
       };
@@ -67,7 +74,8 @@
         display: inline-block;
       }
     </style>
-  <link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png"></head>
+  <link rel="icon" href="https://greekschoolmentone-vic.compass.education/Assets/Pix/favicon_v11855.png">
+</head>
   <body>
     <div id="game-container">
       <div id="game"></div>
@@ -78,7 +86,7 @@
       var parts = getParts(
         window.gameconfig.url,
         window.gameconfig.min,
-        window.gameconfig.max
+        window.gameconfig.max,
       );
       var totalParts = parts.length;
 
@@ -100,11 +108,11 @@
           EJS_gameName = window.gameconfig.name;
           EJS_color = "#0064ff";
           EJS_startOnLoaded = true;
-          EJS_pathtodata = "https://cdn.jsdelivr.net/gh/genizy/emu@master/";
+          EJS_pathtodata = "https://cdn.jsdelivr.net/gh/bubblfan/emu@master/";
           EJS_gameUrl = gameUrl;
           const script = document.createElement("script");
           script.src =
-            "https://cdn.jsdelivr.net/gh/genizy/emu@master/loader.js";
+            "https://cdn.jsdelivr.net/gh/bubblfan/emu@master/loader.js";
           document.body.appendChild(script);
         })
         .catch((error) => {
@@ -113,7 +121,5 @@
             "Error loading game.";
         });
     </script>
-  
-
-<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
-</body></html>
+  </body>
+</html>
