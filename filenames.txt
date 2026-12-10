@@ -2392,7 +2392,6 @@ clquake3.html
 clquake64.html
 clquickieworld.html
 clqwop.html
-clrabbithole106.html
 clracemaster3d.html
 clracingarena.html
 clradicalred.html
